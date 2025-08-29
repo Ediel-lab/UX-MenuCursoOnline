@@ -1,0 +1,106 @@
+:root {
+  --bg-dark: #0D1B2A;         /* Plano de fundo principal */
+  --bg-alt: #1B263B;          /* Seções alternadas, sidebar */
+  --primary: #415A77;         /* Componentes principais */
+  --primary-light: #778DA9;   /* Hover, foco */
+  --text: #E0E1DD;            /* Texto principal */
+  --accent: #E76F51;          /* Botões, links, CTA */
+  --accent-light: #F4A261;    /* Hover em botões de destaque */
+}
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text);
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: var(--bg-alt);
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+}
+
+/* Lista de navegação */
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin-left: auto;
+}
+
+/* Links */
+.nav-list li a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-list li a:hover {
+  color: var(--primary-light);
+}
+
+/* Conteúdo principal */
+main {
+  padding: 100px 20px 20px;
+  background-color: var(--bg-dark);
+}
+
+/* Cards / Seções */
+.section {
+  background-color: var(--bg-alt);
+  padding: 2rem;
+  margin: 2rem 0;
+  border-radius: 8px;
+}
+
+/* Botões */
+.button {
+  background-color: var(--accent);
+  color: var(--text);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: var(--accent-light);
+}
+
+/* Inputs */
+input, textarea {
+  background-color: var(--primary);
+  color: var(--text);
+  border: 1px solid var(--primary-light);
+  padding: 0.5rem;
+  border-radius: 4px;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--accent-light);
+  background-color: var(--primary-light);
+}
